@@ -1,1 +1,1 @@
-# -Mastering-React-JS-Journey
+# Mastering-React-JS-Journey
